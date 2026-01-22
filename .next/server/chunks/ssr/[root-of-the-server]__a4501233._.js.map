@@ -1,0 +1,1 @@
+{"version":3,"sources":["../../../../src/pages/_app.js"],"sourcesContent":["import '../styles.css';\r\n\r\nexport default function MyApp({ Component, pageProps }) {\r\n    return <Component {...pageProps} />;\r\n}\r\n"],"names":[],"mappings":"0IAEe,SAAS,EAAM,WAAE,CAAS,WAAE,CAAS,CAAE,EAClD,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,CAAW,GAAG,CAAS,EACnC"}

@@ -1,0 +1,207 @@
+[00:00:00.722] Server  LOG     ✓ Ready in 454ms
+[00:00:00.783] Server  ERROR   ⨯ ./src/Dashboard.js:4:1
+Module not found: Can't resolve '../utils'
+  2 | import { useRouter } from 'next/router';
+  3 | import Link from 'next/link';
+> 4 | import { getUserDetails } from '../utils';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const Dashboard = () => {
+  7 |     const [role, setRole] = useState('');
+
+
+
+Import traces:
+  Browser:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+  SSR:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:00.785] Server  ERROR   ⨯ ./src/Dashboard.js:4:1
+Module not found: Can't resolve '../utils'
+  2 | import { useRouter } from 'next/router';
+  3 | import Link from 'next/link';
+> 4 | import { getUserDetails } from '../utils';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const Dashboard = () => {
+  7 |     const [role, setRole] = useState('');
+
+
+
+Import traces:
+  Browser:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+  SSR:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:00.786] Server  ERROR   ⨯ ./src/Dashboard.js:4:1
+Module not found: Can't resolve '../utils'
+  2 | import { useRouter } from 'next/router';
+  3 | import Link from 'next/link';
+> 4 | import { getUserDetails } from '../utils';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const Dashboard = () => {
+  7 |     const [role, setRole] = useState('');
+
+
+
+Import traces:
+  Browser:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+  SSR:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:00.787] Server  ERROR   ⨯ ./src/Dashboard.js:4:1
+Module not found: Can't resolve '../utils'
+  2 | import { useRouter } from 'next/router';
+  3 | import Link from 'next/link';
+> 4 | import { getUserDetails } from '../utils';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const Dashboard = () => {
+  7 |     const [role, setRole] = useState('');
+
+
+
+Import traces:
+  Browser:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+  SSR:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:00.790] Server  ERROR   ⨯ ./src/Dashboard.js:4:1
+Module not found: Can't resolve '../utils'
+  2 | import { useRouter } from 'next/router';
+  3 | import Link from 'next/link';
+> 4 | import { getUserDetails } from '../utils';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const Dashboard = () => {
+  7 |     const [role, setRole] = useState('');
+
+
+
+Import traces:
+  Browser:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+  SSR:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:01.016] Browser ERROR   uncaughtError: Error: ./src/Dashboard.js:4:1
+Module not found: Can't resolve '../utils'
+  2 | import { useRouter } from 'next/router';
+  3 | import Link from 'next/link';
+> 4 | import { getUserDetails } from '../utils';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const Dashboard = () => {
+  7 |     const [role, setRole] = useState('');
+
+
+
+Import traces:
+  Browser:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+  SSR:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:01.214] Browser ERROR   ./src/Dashboard.js:4:1
+Module not found: Can't resolve '../utils'
+  2 | import { useRouter } from 'next/router';
+  3 | import Link from 'next/link';
+> 4 | import { getUserDetails } from '../utils';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const Dashboard = () => {
+  7 |     const [role, setRole] = useState('');
+
+Import traces:
+  Browser:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+  SSR:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:02.214] Browser ERROR   ./src/Dashboard.js:4:1
+Module not found: Can't resolve '../utils'
+  2 | import { useRouter } from 'next/router';
+  3 | import Link from 'next/link';
+> 4 | import { getUserDetails } from '../utils';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const Dashboard = () => {
+  7 |     const [role, setRole] = useState('');
+
+Import traces:
+  Browser:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+  SSR:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:39.417] Server  LOG     ✓ Compiled in 41ms
+[00:00:40.211] Browser ERROR   ./src/Dashboard.js:4:1
+Module not found: Can't resolve '../utils'
+  2 | import { useRouter } from 'next/router';
+  3 | import Link from 'next/link';
+> 4 | import { getUserDetails } from '../utils';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 |
+  6 | const Dashboard = () => {
+  7 |     const [role, setRole] = useState('');
+
+Import traces:
+  Browser:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+  SSR:
+    ./src/Dashboard.js
+    ./src/pages/dashboard.js
+
+https://nextjs.org/docs/messages/module-not-found
+[00:01:01.309] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.

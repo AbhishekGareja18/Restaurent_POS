@@ -1,0 +1,13 @@
+{
+  "/": "pages/index.js",
+  "/_app": "pages/_app.js",
+  "/_document": "pages/_document.js",
+  "/_error": "pages/_error.js",
+  "/categories": "pages/categories.js",
+  "/dashboard": "pages/dashboard.js",
+  "/login": "pages/login.js",
+  "/menu": "pages/menu.js",
+  "/orders": "pages/orders.js",
+  "/restaurant": "pages/restaurant.js",
+  "/users": "pages/users.js"
+}

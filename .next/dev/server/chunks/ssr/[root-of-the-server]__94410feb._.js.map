@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 28, "column": 0}, "map": {"version":3,"sources":["file:///D:/SEM-6/Restaurant%20Project/src/pages/index.js"],"sourcesContent":["import { useEffect } from 'react';\r\nimport { useRouter } from 'next/router';\r\n\r\nexport default function Home() {\r\n    const router = useRouter();\r\n    useEffect(() => {\r\n        router.replace('/login');\r\n    }, [router]);\r\n    return null;\r\n}\r\n"],"names":[],"mappings":";;;;AAAA;AACA;;;AAEe,SAAS;IACpB,MAAM,SAAS,IAAA,oIAAS;IACxB,IAAA,gHAAS,EAAC;QACN,OAAO,OAAO,CAAC;IACnB,GAAG;QAAC;KAAO;IACX,OAAO;AACX"}}]
+}
